@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haskins Recycling — Waste &amp; Junk Removal in Bristol</title>
+  <meta name="description" content="Haskins Recycling is a Bristol-based company collecting waste, rubbish and junk from Bristol and surrounding counties. Home, office, garden, builders waste &amp; scrap metal. No job too big or too small. Free quotes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♻️</text></svg>" />
+</head>
+<body>
+  <!-- Progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="brand" aria-label="Haskins Recycling home">
+        <span class="brand__icon">♻️</span>
+        <span class="brand__text">Haskins<span class="brand__accent">Recycling</span></span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#why">Why us</a>
+        <a href="#areas">Areas</a>
+        <a href="#contact" class="nav__cta">Free Quote</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero__blob hero__blob--1"></div>
+    <div class="hero__blob hero__blob--2"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="pill reveal">♻️ Bristol's friendly waste collectors</span>
+        <h1 class="reveal">Junk gone. <span class="grad">Greener Bristol.</span></h1>
+        <p class="hero__sub reveal">
+          Haskins Recycling collects your waste, rubbish and junk from across Bristol
+          and the surrounding counties. Fast, fair and fully cleared — <strong>no job too
+          big or too small.</strong>
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#contact" class="btn btn--primary">Get a free quote</a>
+          <a href="tel:07539864078" class="btn btn--ghost">📞 07539 864078</a>
+        </div>
+        <ul class="hero__trust reveal">
+          <li><strong>Same-week</strong> collections</li>
+          <li><strong>Licensed</strong> waste carriers</li>
+          <li><strong>Friendly</strong> local team</li>
+        </ul>
+      </div>
+      <div class="hero__card reveal">
+        <div class="ticket">
+          <div class="ticket__top">
+            <span class="ticket__logo">♻️</span>
+            <div>
+              <p class="ticket__name">Haskins Recycling</p>
+              <p class="ticket__tag">Waste &amp; junk removal • Bristol</p>
+            </div>
+          </div>
+          <ul class="ticket__list">
+            <li><span class="check">✓</span> Home clearance</li>
+            <li><span class="check">✓</span> Office clearance</li>
+            <li><span class="check">✓</span> Garden waste</li>
+            <li><span class="check">✓</span> Builders waste</li>
+            <li><span class="check">✓</span> Scrap metal</li>
+          </ul>
+          <div class="ticket__foot">
+            <span>Free quote</span>
+            <span class="ticket__dash"></span>
+            <span>No job too big or small 👍🏽</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>♻️ Home clearance</span><span>♻️ Office clearance</span><span>♻️ Garden waste</span>
+        <span>♻️ Builders waste</span><span>♻️ Scrap metal</span><span>♻️ Free quotes</span>
+        <span>♻️ Home clearance</span><span>♻️ Office clearance</span><span>♻️ Garden waste</span>
+        <span>♻️ Builders waste</span><span>♻️ Scrap metal</span><span>♻️ Free quotes</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promises -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stat reveal"><span class="stat__ico">💷</span><span class="stat__head">Free quotes</span><span class="stat__label">No-obligation, no hidden fees</span></div>
+      <div class="stat reveal"><span class="stat__ico">📍</span><span class="stat__head">Bristol based</span><span class="stat__label">&amp; the surrounding counties</span></div>
+      <div class="stat reveal"><span class="stat__ico">♻️</span><span class="stat__head">Recycle first</span><span class="stat__label">We divert what we can from landfill</span></div>
+      <div class="stat reveal"><span class="stat__ico">👍🏽</span><span class="stat__head">Big or small</span><span class="stat__label">No job too big or too small</span></div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow">What we clear</span>
+        <h2>Whatever's in the way, <span class="grad">we'll shift it</span></h2>
+        <p>From a single sofa to a full house, office strip-out or a garden full of green waste — pick what you need and we'll handle the heavy lifting.</p>
+      </div>
+      <div class="grid grid--services">
+        <article class="card reveal" tabindex="0">
+          <div class="card__icon">🏠</div>
+          <h3>Home Clearance</h3>
+          <p>Full or partial house clears, garages, lofts, sheds and end-of-tenancy junk — emptied and swept.</p>
+          <span class="card__tag">Most popular</span>
+        </article>
+        <article class="card reveal" tabindex="0">
+          <div class="card__icon">🏢</div>
+          <h3>Office Clearance</h3>
+          <p>Old desks, chairs, IT and fit-out waste cleared with minimal disruption to your working day.</p>
+        </article>
+        <article class="card reveal" tabindex="0">
+          <div class="card__icon">🌿</div>
+          <h3>Garden Waste</h3>
+          <p>Branches, hedge trimmings, turf, soil and that pile of bags you've been meaning to deal with.</p>
+        </article>
+        <article class="card reveal" tabindex="0">
+          <div class="card__icon">🧱</div>
+          <h3>Builders Waste</h3>
+          <p>Rubble, timber, plasterboard and site clearances collected so your project keeps moving.</p>
+        </article>
+        <article class="card reveal" tabindex="0">
+          <div class="card__icon">🔩</div>
+          <h3>Scrap Metal</h3>
+          <p>Old appliances, radiators, pipes and metal of all kinds collected and responsibly recycled.</p>
+        </article>
+        <article class="card card--cta reveal" tabindex="0">
+          <div class="card__icon">💬</div>
+          <h3>Something else?</h3>
+          <p>If it's waste, rubbish or junk, just ask. No job too big or too small.</p>
+          <a href="#contact" class="card__link">Get a quote →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section section--alt" id="how">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow">Simple as 1-2-3</span>
+        <h2>How it works</h2>
+        <p>No skips to hire, no permits to chase. We do the lot.</p>
+      </div>
+      <div class="grid grid--steps">
+        <div class="step reveal">
+          <span class="step__num">1</span>
+          <h3>Get in touch</h3>
+          <p>Call, text or email us a few details — and a photo if you have one. We'll send back a free, no-obligation quote.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__num">2</span>
+          <h3>We collect</h3>
+          <p>Pick a day that suits you. Our team turns up on time, lifts, loads and clears it all away for you.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__num">3</span>
+          <h3>We recycle</h3>
+          <p>We sort and divert as much as possible from landfill — keeping Bristol that little bit greener.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section" id="why">
+    <div class="container why__grid">
+      <div class="why__text reveal">
+        <span class="eyebrow">Why Haskins</span>
+        <h2>A local team that <span class="grad">turns up and gets it done</span></h2>
+        <p>We're a Bristol-based company built on quick replies, fair prices and leaving every job clean and tidy. When you call Haskins, you get real people — not a call centre.</p>
+        <ul class="ticks">
+          <li>Free quotes with no hidden fees</li>
+          <li>We recycle and reuse as much as we can</li>
+          <li>Polite, careful crews who respect your home or site</li>
+          <li>Flexible collection slots to suit you</li>
+          <li>No job too big or too small</li>
+        </ul>
+        <a href="#contact" class="btn btn--primary">Book your collection</a>
+      </div>
+      <div class="why__panel reveal">
+        <div class="quote">
+          <p class="quote__lead">Need it gone?</p>
+          <p class="quote__text">Send us a few details — and a photo if you have one — and we'll come back with a free, no-obligation quote. Pick a time that suits you and we'll do the rest.</p>
+          <a href="#contact" class="btn btn--light">Get your free quote</a>
+        </div>
+        <div class="badge-row">
+          <div class="badge">♻️<span>Eco-first</span></div>
+          <div class="badge">📍<span>Bristol local</span></div>
+          <div class="badge">⚡<span>Fast response</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Areas -->
+  <section class="section section--alt" id="areas">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow">Where we work</span>
+        <h2>Covering Bristol &amp; surrounding counties</h2>
+        <p>Based in Bristol and collecting from the city and well beyond. If you're nearby, just ask.</p>
+      </div>
+      <div class="areas reveal" id="areas-list">
+        <span>Bristol</span><span>Bedminster</span><span>Bishopston</span><span>Clifton</span>
+        <span>Fishponds</span><span>Filton</span><span>Kingswood</span><span>Brislington</span>
+        <span>Horfield</span><span>Westbury-on-Trym</span><span>Keynsham</span><span>Portishead</span>
+        <span>Clevedon</span><span>Thornbury</span><span>South Gloucestershire</span><span>North Somerset</span>
+        <span>Bath</span><span>&amp; surrounding areas</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Quote -->
+  <section class="section contact" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__info reveal">
+        <span class="eyebrow">Free quote</span>
+        <h2>Let's clear it</h2>
+        <p>Tell us what you need gone and we'll come back with a fair price — no obligation. Prefer to talk? Call or text any time.</p>
+        <div class="contact__methods">
+          <a class="method" href="tel:07539864078">
+            <span class="method__icon">📞</span>
+            <span><strong>Call or text</strong><br />07539 864078</span>
+          </a>
+          <a class="method" href="mailto:haskinsrecycling@yahoo.com">
+            <span class="method__icon">✉️</span>
+            <span><strong>Email</strong><br />haskinsrecycling@yahoo.com</span>
+          </a>
+          <div class="method">
+            <span class="method__icon">📍</span>
+            <span><strong>Based in</strong><br />Bristol &amp; surrounding counties</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="quote-form reveal" id="quoteForm" novalidate>
+        <h3>Request a free quote</h3>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="07…" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@email.com" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="service">What needs clearing?</label>
+          <select id="service" name="service">
+            <option>Home clearance</option>
+            <option>Office clearance</option>
+            <option>Garden waste</option>
+            <option>Builders waste</option>
+            <option>Scrap metal</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">A few details</label>
+          <textarea id="message" name="message" rows="3" placeholder="e.g. Half a garage of furniture and boxes in Bedminster, ground floor."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send my request</button>
+        <p class="form__note" id="formNote">We'll reply with your free quote — usually same day.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__icon">♻️</span>
+        <span class="brand__text">Haskins<span class="brand__accent">Recycling</span></span>
+        <p>Bristol-based waste &amp; junk collection. No job too big or too small.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#areas">Areas</a>
+        <a href="#contact">Free quote</a>
+      </div>
+      <div class="footer__contact">
+        <a href="tel:07539864078">📞 07539 864078</a>
+        <a href="mailto:haskinsrecycling@yahoo.com">✉️ haskinsrecycling@yahoo.com</a>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <span>© <span id="year"></span> Haskins Recycling — Bristol. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <a href="#contact" class="fab" id="fab" aria-label="Get a free quote">♻️ Free quote</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
